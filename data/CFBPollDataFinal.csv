@@ -23402,3 +23402,141 @@
 "Western Kentucky",2026,9,"Conference USA",0,NA,"L",21,35,-14,"Delaware","Conference USA",3,4,0,0,NA,0,0,3,4,3,5,-1
 "Western Michigan",2026,9,"Mid-American",0,NA,"W",23,10,13,"Bowling Green","Mid-American",2,6,0,0,NA,0,0,5,3,6,3,1
 "Wyoming",2026,9,"Mountain West",0,NA,"BYE",NA,NA,NA,"BYE","BYE",NA,NA,0,0,NA,0,0,5,3,5,3,3
+"Miami (FL)",2026,10,"ACC",1740,1,"L",24,31,-7,"Notre Dame","FBS Independents",7,1,1476,1430,-310,3,0,8,0,8,1,-1
+"Georgia",2026,10,"SEC",1648,2,"W",42,7,35,"Ole Miss","SEC",6,2,953,1729,81,4,0,7,1,8,1,2
+"Utah",2026,10,"Big 12",1540,3,"W",28,20,8,"BYU","Big 12",7,1,1358,1675,135,0,1,8,0,9,0,9
+"Notre Dame",2026,10,"FBS Independents",1476,4,"W",31,24,7,"Miami (FL)","ACC",8,0,1740,1597,121,4,0,7,1,8,1,2
+"UCLA",2026,10,"Big Ten",1473,5,"W",34,20,14,"Minnesota","Big Ten",5,3,8,1542,69,0,1,8,0,9,0,9
+"Indiana",2026,10,"Big Ten",1446,6,"BYE",NA,NA,NA,"BYE","BYE",NA,NA,0,1376,-70,0,0,8,1,8,1,2
+"BYU",2026,10,"Big 12",1358,7,"L",20,28,-8,"Utah","Big 12",8,0,1540,1041,-317,0,0,7,1,7,2,-1
+"Kentucky",2026,10,"SEC",1253,8,"L",6,34,-28,"Tennessee","SEC",6,2,719,897,-356,0,0,7,1,7,2,-1
+"Alabama",2026,10,"SEC",1107,9,"W",31,13,18,"LSU","SEC",6,2,814,1334,227,5,0,6,2,7,2,2
+"Texas",2026,10,"SEC",1057,10,"W",34,20,14,"Missouri","SEC",6,2,475,1253,196,4,0,6,2,7,2,3
+"Ohio State",2026,10,"Big Ten",1049,11,"L",28,41,-13,"Oregon","Big Ten",5,3,55,349,-700,5,0,6,2,6,3,-2
+"Ole Miss",2026,10,"SEC",953,12,"L",7,42,-35,"Georgia","SEC",7,1,1648,415,-538,0,0,6,2,6,3,-1
+"Texas Tech",2026,10,"Big 12",931,13,"W",53,48,5,"West Virginia","Big 12",5,3,0,1082,151,0,0,7,1,8,1,2
+"Wake Forest",2026,10,"ACC",898,14,"W",77,0,77,"Merrimack","FCS Independents",0,1,0,1067,169,0,0,7,1,8,1,6
+"LSU",2026,10,"SEC",814,15,"L",13,31,-18,"Alabama","SEC",6,2,1107,277,-537,4,0,6,2,6,3,-1
+"Tennessee",2026,10,"SEC",719,16,"W",34,6,28,"Kentucky","SEC",7,1,1253,1177,458,2,0,6,2,7,2,1
+"Houston",2026,10,"Big 12",590,17,"W",31,24,7,"Cincinnati","Big 12",5,3,0,803,213,0,0,6,2,7,2,1
+"USC",2026,10,"Big Ten",539,18,"BYE",NA,NA,NA,"BYE","BYE",NA,NA,0,679,140,2,0,7,2,7,2,1
+"Missouri",2026,10,"SEC",475,19,"L",20,34,-14,"Texas","SEC",6,2,1057,50,-425,0,0,6,2,6,3,-1
+"Boise State",2026,10,"Pac-12",451,20,"W",64,38,26,"Colorado State","Pac-12",3,5,0,563,112,0,0,7,1,8,1,8
+"Iowa",2026,10,"Big Ten",401,21,"W",24,10,14,"Northwestern","Big Ten",6,2,79,659,258,0,0,6,2,7,2,2
+"New Mexico",2026,10,"Mountain West",179,22,"W",31,3,28,"Nevada","Mountain West",3,5,0,301,122,0,0,7,1,8,1,6
+"South Carolina",2026,10,"SEC",163,23,"W",17,9,8,"Texas A&M","SEC",4,4,0,399,236,0,0,5,3,6,3,4
+"Arizona",2026,10,"Big 12",154,24,"W",29,28,1,"TCU","Big 12",4,4,0,324,170,0,0,6,2,7,2,1
+"Florida",2026,10,"SEC",94,25,"L",7,23,-16,"Oklahoma","SEC",4,4,0,0,NA,2,0,5,3,5,4,-2
+"Northwestern",2026,10,"Big Ten",79,26,"L",10,24,-14,"Iowa","Big Ten",6,2,401,0,NA,0,0,6,2,6,3,-2
+"Oregon",2026,10,"Big Ten",55,27,"W",41,28,13,"Ohio State","Big Ten",6,2,1049,517,462,0,0,5,3,6,3,2
+"UTSA",2026,10,"American Athletic",43,28,"L",29,60,-31,"Florida Atlantic","American Athletic",5,3,0,0,NA,0,0,7,1,7,2,-1
+"SMU",2026,10,"ACC",27,29,"W",51,28,23,"Virginia Tech","ACC",6,2,12,118,91,0,0,6,2,7,2,1
+"Virginia Tech",2026,10,"ACC",12,30,"L",28,51,-23,"SMU","ACC",6,2,27,0,NA,0,0,6,2,6,3,-1
+"Duke",2026,10,"ACC",10,31,"W",41,3,38,"NC State","ACC",4,4,0,49,39,0,0,6,2,7,2,3
+"Minnesota",2026,10,"Big Ten",8,32,"L",20,34,-14,"UCLA","Big Ten",8,0,1473,0,NA,0,0,5,3,5,4,-2
+"Liberty",2026,10,"Conference USA",4,33,"W",30,14,16,"New Mexico State","Conference USA",3,5,0,14,10,0,0,7,1,8,1,8
+"Oklahoma State",2026,10,"Big 12",3,34,"W",66,28,38,"Kansas State","Big 12",4,4,0,21,18,0,0,5,3,6,3,1
+"Louisville",2026,10,"ACC",1,35,"W",44,17,27,"Georgia Tech","ACC",2,6,0,10,9,0,0,5,3,6,3,4
+"Air Force",2026,10,"Mountain West",0,NA,"W",24,21,3,"Army","American Athletic",5,3,0,0,NA,0,0,6,2,7,2,2
+"Akron",2026,10,"Mid-American",0,NA,"L",20,28,-8,"Ohio","Mid-American",6,2,0,0,NA,0,0,1,7,1,8,-7
+"Appalachian State",2026,10,"Sun Belt",0,NA,"L",23,39,-16,"Georgia State","Sun Belt",4,4,0,0,NA,0,0,5,3,5,4,-2
+"Arizona State",2026,10,"Big 12",0,NA,"W",20,10,10,"Colorado","Big 12",3,5,0,0,NA,0,0,4,4,5,4,1
+"Arkansas",2026,10,"SEC",0,NA,"L",23,26,-3,"Auburn","SEC",4,4,0,0,NA,0,0,3,5,3,6,-2
+"Arkansas State",2026,10,"Sun Belt",0,NA,"L",17,19,-2,"UL Monroe","Sun Belt",1,7,0,0,NA,0,0,4,4,4,5,-1
+"Army",2026,10,"American Athletic",0,NA,"L",21,24,-3,"Air Force","Mountain West",6,2,0,0,NA,0,0,5,3,5,4,-2
+"Auburn",2026,10,"SEC",0,NA,"W",26,23,3,"Arkansas","SEC",3,5,0,0,NA,1,0,4,4,5,4,1
+"Ball State",2026,10,"Mid-American",0,NA,"L",30,31,-1,"Massachusetts","Mid-American",4,4,0,0,NA,0,0,3,5,3,6,-1
+"Baylor",2026,10,"Big 12",0,NA,"W",42,31,11,"Iowa State","Big 12",4,4,0,0,NA,0,0,5,3,6,3,2
+"Boston College",2026,10,"ACC",0,NA,"L",24,31,-7,"Florida State","ACC",3,5,0,0,NA,0,0,4,4,4,5,-2
+"Bowling Green",2026,10,"Mid-American",0,NA,"BYE",NA,NA,NA,"BYE","BYE",NA,NA,0,0,NA,0,0,2,7,2,7,-3
+"Buffalo",2026,10,"Mid-American",0,NA,"W",34,31,3,"Miami (OH)","Mid-American",5,3,0,0,NA,0,0,5,3,6,3,4
+"California",2026,10,"ACC",0,NA,"BYE",NA,NA,NA,"BYE","BYE",NA,NA,0,0,NA,0,0,3,6,3,6,-3
+"Central Michigan",2026,10,"Mid-American",0,NA,"W",35,7,28,"Eastern Michigan","Mid-American",4,5,0,0,NA,0,0,3,5,4,5,1
+"Charlotte",2026,10,"American Athletic",0,NA,"L",12,23,-11,"UAB","American Athletic",4,4,0,0,NA,0,0,1,7,1,8,-2
+"Cincinnati",2026,10,"Big 12",0,NA,"L",24,31,-7,"Houston","Big 12",6,2,590,0,NA,0,0,5,3,5,4,-2
+"Clemson",2026,10,"ACC",0,NA,"W",18,13,5,"Syracuse","ACC",4,4,0,0,NA,4,0,5,3,6,3,2
+"Coastal Carolina",2026,10,"Sun Belt",0,NA,"L",8,21,-13,"Old Dominion","Sun Belt",2,7,0,0,NA,0,0,3,5,3,6,-1
+"Colorado",2026,10,"Big 12",0,NA,"L",10,20,-10,"Arizona State","Big 12",4,4,0,0,NA,0,0,3,5,3,6,-1
+"Colorado State",2026,10,"Pac-12",0,NA,"L",38,64,-26,"Boise State","Pac-12",7,1,451,0,NA,0,0,3,5,3,6,-2
+"Delaware",2026,10,"Conference USA",0,NA,"L",40,42,-2,"Kennesaw State","Conference USA",2,6,0,0,NA,0,0,4,4,4,5,-1
+"East Carolina",2026,10,"American Athletic",0,NA,"W",20,17,3,"South Florida","American Athletic",6,2,0,0,NA,0,0,4,4,5,4,2
+"Eastern Michigan",2026,10,"Mid-American",0,NA,"L",7,35,-28,"Central Michigan","Mid-American",3,5,0,0,NA,0,0,4,5,4,6,-3
+"Florida Atlantic",2026,10,"American Athletic",0,NA,"W",60,29,31,"UTSA","American Athletic",7,1,43,0,NA,0,0,5,3,6,3,1
+"Florida International",2026,10,"Conference USA",0,NA,"W",23,20,3,"Missouri State","Conference USA",3,5,0,0,NA,0,0,3,5,4,5,1
+"Florida State",2026,10,"ACC",0,NA,"W",31,24,7,"Boston College","ACC",4,4,0,0,NA,1,0,3,5,4,5,1
+"Fresno State",2026,10,"Pac-12",0,NA,"L",10,17,-7,"Utah State","Pac-12",3,5,0,0,NA,0,0,5,3,5,4,-1
+"Georgia Southern",2026,10,"Sun Belt",0,NA,"W",49,13,36,"Marshall","Sun Belt",5,3,0,0,NA,0,0,4,4,5,4,3
+"Georgia State",2026,10,"Sun Belt",0,NA,"W",39,23,16,"Appalachian State","Sun Belt",5,3,0,0,NA,0,0,4,4,5,4,1
+"Georgia Tech",2026,10,"ACC",0,NA,"L",17,44,-27,"Louisville","ACC",5,3,1,0,NA,0,0,2,6,2,7,-4
+"Hawai'i",2026,10,"Mountain West",0,NA,"W",17,14,3,"UTEP","Mountain West",1,7,0,0,NA,0,0,2,6,3,6,2
+"Illinois",2026,10,"Big Ten",0,NA,"W",24,13,11,"Nebraska","Big Ten",5,3,0,0,NA,0,0,5,3,6,3,4
+"Iowa State",2026,10,"Big 12",0,NA,"L",31,42,-11,"Baylor","Big 12",5,3,0,0,NA,0,0,4,4,4,5,-1
+"Jacksonville State",2026,10,"Conference USA",0,NA,"W",47,14,33,"Sam Houston","Conference USA",1,7,0,0,NA,0,0,6,2,7,2,6
+"James Madison",2026,10,"Sun Belt",0,NA,"W",54,23,31,"Southern Miss","Sun Belt",3,5,0,0,NA,0,0,7,2,8,2,1
+"Kansas",2026,10,"Big 12",0,NA,"L",32,33,-1,"UCF","Big 12",4,4,0,0,NA,0,0,3,5,3,6,-2
+"Kansas State",2026,10,"Big 12",0,NA,"L",28,66,-38,"Oklahoma State","Big 12",5,3,3,0,NA,0,0,4,4,4,5,-3
+"Kennesaw State",2026,10,"Conference USA",0,NA,"W",42,40,2,"Delaware","Conference USA",4,4,0,0,NA,0,0,2,6,3,6,2
+"Kent State",2026,10,"Mid-American",0,NA,"BYE",NA,NA,NA,"BYE","BYE",NA,NA,0,0,NA,0,0,3,6,3,6,-1
+"Louisiana",2026,10,"Sun Belt",0,NA,"W",28,26,2,"South Alabama","Sun Belt",4,4,0,0,NA,0,0,5,3,6,3,1
+"Louisiana Tech",2026,10,"Sun Belt",0,NA,"W",41,17,24,"Troy","Sun Belt",4,4,0,0,NA,0,0,6,2,7,2,6
+"Marshall",2026,10,"Sun Belt",0,NA,"L",13,49,-36,"Georgia Southern","Sun Belt",4,4,0,0,NA,0,0,5,3,5,4,-1
+"Maryland",2026,10,"Big Ten",0,NA,"W",34,29,5,"Purdue","Big Ten",3,5,0,0,NA,0,0,2,6,3,6,1
+"Massachusetts",2026,10,"Mid-American",0,NA,"W",31,30,1,"Ball State","Mid-American",3,5,0,0,NA,0,0,4,4,5,4,1
+"Memphis",2026,10,"American Athletic",0,NA,"BYE",NA,NA,NA,"BYE","BYE",NA,NA,0,0,NA,0,0,7,2,7,2,2
+"Miami (OH)",2026,10,"Mid-American",0,NA,"L",31,34,-3,"Buffalo","Mid-American",5,3,0,0,NA,0,0,5,3,5,4,-1
+"Michigan",2026,10,"Big Ten",0,NA,"L",6,15,-9,"Michigan State","Big Ten",2,6,0,0,NA,4,0,5,3,5,4,-1
+"Michigan State",2026,10,"Big Ten",0,NA,"W",15,6,9,"Michigan","Big Ten",5,3,0,0,NA,0,0,2,6,3,6,1
+"Middle Tennessee",2026,10,"Conference USA",0,NA,"W",51,42,9,"Western Kentucky","Conference USA",3,5,0,0,NA,0,0,4,4,5,4,1
+"Mississippi State",2026,10,"SEC",0,NA,"L",23,25,-2,"Vanderbilt","SEC",3,5,0,0,NA,0,0,4,4,4,5,-5
+"Missouri State",2026,10,"Conference USA",0,NA,"L",20,23,-3,"Florida International","Conference USA",3,5,0,0,NA,0,0,3,5,3,6,-1
+"NC State",2026,10,"ACC",0,NA,"L",3,41,-38,"Duke","ACC",6,2,10,0,NA,0,0,4,4,4,5,-1
+"Navy",2026,10,"American Athletic",0,NA,"W",42,35,7,"Temple","American Athletic",2,6,0,0,NA,0,0,2,6,3,6,1
+"Nebraska",2026,10,"Big Ten",0,NA,"L",13,24,-11,"Illinois","Big Ten",5,3,0,0,NA,1,0,5,3,5,4,-4
+"Nevada",2026,10,"Mountain West",0,NA,"L",3,31,-28,"New Mexico","Mountain West",7,1,179,0,NA,0,0,3,5,3,6,-2
+"New Mexico State",2026,10,"Conference USA",0,NA,"L",14,30,-16,"Liberty","Conference USA",7,1,4,0,NA,0,0,3,5,3,6,-2
+"North Carolina",2026,10,"ACC",0,NA,"W",38,21,17,"UConn","FBS Independents",4,4,0,0,NA,0,0,4,4,5,4,1
+"North Dakota State",2026,10,"Mountain West",0,NA,"BYE",NA,NA,NA,"BYE","BYE",NA,NA,0,0,NA,0,0,7,2,7,2,1
+"North Texas",2026,10,"American Athletic",0,NA,"W",52,23,29,"Rice","American Athletic",1,7,0,2,NA,0,0,6,2,7,2,6
+"Northern Illinois",2026,10,"Mountain West",0,NA,"L",19,30,-11,"San Jose State","Mountain West",4,5,0,0,NA,0,0,0,8,0,9,-9
+"Ohio",2026,10,"Mid-American",0,NA,"W",28,20,8,"Akron","Mid-American",1,7,0,0,NA,0,0,6,2,7,2,6
+"Oklahoma",2026,10,"SEC",0,NA,"W",23,7,16,"Florida","SEC",5,3,94,0,NA,0,0,4,4,5,4,1
+"Old Dominion",2026,10,"Sun Belt",0,NA,"W",21,8,13,"Coastal Carolina","Sun Belt",3,5,0,0,NA,0,0,2,7,3,7,1
+"Oregon State",2026,10,"Pac-12",0,NA,"L",21,42,-21,"Texas State","Pac-12",4,4,0,0,NA,0,0,5,3,5,4,-2
+"Penn State",2026,10,"Big Ten",0,NA,"W",28,25,3,"Washington","Big Ten",5,3,0,0,NA,0,0,4,4,5,4,2
+"Pittsburgh",2026,10,"ACC",0,NA,"BYE",NA,NA,NA,"BYE","BYE",NA,NA,0,0,NA,0,0,6,3,6,3,1
+"Purdue",2026,10,"Big Ten",0,NA,"L",29,34,-5,"Maryland","Big Ten",2,6,0,0,NA,0,0,3,5,3,6,-3
+"Rice",2026,10,"American Athletic",0,NA,"L",23,52,-29,"North Texas","American Athletic",6,2,0,0,NA,0,0,1,7,1,8,-8
+"Rutgers",2026,10,"Big Ten",0,NA,"L",10,31,-21,"Wisconsin","Big Ten",5,3,0,0,NA,0,0,2,6,2,7,-3
+"Sacramento State",2026,10,"Mid-American",0,NA,"L",17,20,-3,"Toledo","Mid-American",6,2,0,0,NA,0,0,2,7,2,8,-1
+"Sam Houston",2026,10,"Conference USA",0,NA,"L",14,47,-33,"Jacksonville State","Conference USA",6,2,0,0,NA,0,0,1,7,1,8,-6
+"San Diego State",2026,10,"Pac-12",0,NA,"BYE",NA,NA,NA,"BYE","BYE",NA,NA,0,0,NA,0,0,4,5,4,5,1
+"San Jose State",2026,10,"Mountain West",0,NA,"W",30,19,11,"Northern Illinois","Mountain West",0,8,0,0,NA,0,0,4,5,5,5,1
+"South Alabama",2026,10,"Sun Belt",0,NA,"L",26,28,-2,"Louisiana","Sun Belt",5,3,0,0,NA,0,0,4,4,4,5,-3
+"South Florida",2026,10,"American Athletic",0,NA,"L",17,20,-3,"East Carolina","American Athletic",4,4,0,0,NA,0,0,6,2,6,3,-1
+"Southern Miss",2026,10,"Sun Belt",0,NA,"L",23,54,-31,"James Madison","Sun Belt",7,2,0,0,NA,0,0,3,5,3,6,-1
+"Stanford",2026,10,"ACC",0,NA,"BYE",NA,NA,NA,"BYE","BYE",NA,NA,0,0,NA,0,0,4,5,4,5,-1
+"Syracuse",2026,10,"ACC",0,NA,"L",13,18,-5,"Clemson","ACC",5,3,0,0,NA,0,0,4,4,4,5,-1
+"TCU",2026,10,"Big 12",0,NA,"L",28,29,-1,"Arizona","Big 12",6,2,154,0,NA,0,0,4,4,4,5,-1
+"Temple",2026,10,"American Athletic",0,NA,"L",35,42,-7,"Navy","American Athletic",2,6,0,0,NA,0,0,2,6,2,7,-4
+"Texas A&M",2026,10,"SEC",0,NA,"L",9,17,-8,"South Carolina","SEC",5,3,163,0,NA,3,0,4,4,4,5,-2
+"Texas State",2026,10,"Pac-12",0,NA,"W",42,21,21,"Oregon State","Pac-12",5,3,0,0,NA,0,0,4,4,5,4,1
+"Toledo",2026,10,"Mid-American",0,NA,"W",20,17,3,"Sacramento State","Mid-American",2,7,0,0,NA,0,0,6,2,7,2,3
+"Troy",2026,10,"Sun Belt",0,NA,"L",17,41,-24,"Louisiana Tech","Sun Belt",6,2,0,0,NA,0,0,4,4,4,5,-1
+"Tulane",2026,10,"American Athletic",0,NA,"L",10,60,-50,"Tulsa","American Athletic",4,4,0,0,NA,0,0,4,4,4,5,-1
+"Tulsa",2026,10,"American Athletic",0,NA,"W",60,10,50,"Tulane","American Athletic",4,4,0,0,NA,0,0,4,4,5,4,1
+"UAB",2026,10,"American Athletic",0,NA,"W",23,12,11,"Charlotte","American Athletic",1,7,0,0,NA,0,0,4,4,5,4,1
+"UCF",2026,10,"Big 12",0,NA,"W",33,32,1,"Kansas","Big 12",3,5,0,0,NA,0,0,4,4,5,4,1
+"UConn",2026,10,"FBS Independents",0,NA,"L",21,38,-17,"North Carolina","ACC",4,4,0,0,NA,0,0,4,4,4,5,-2
+"UL Monroe",2026,10,"Sun Belt",0,NA,"W",19,17,2,"Arkansas State","Sun Belt",4,4,0,0,NA,0,0,1,7,2,7,1
+"UNLV",2026,10,"Mountain West",0,NA,"L",35,41,-6,"Wyoming","Mountain West",5,3,0,0,NA,0,0,5,3,5,4,-1
+"UTEP",2026,10,"Mountain West",0,NA,"L",14,17,-3,"Hawai'i","Mountain West",2,6,0,0,NA,0,0,1,7,1,8,-7
+"Utah State",2026,10,"Pac-12",0,NA,"W",17,10,7,"Fresno State","Pac-12",5,3,0,0,NA,0,0,3,5,4,5,2
+"Vanderbilt",2026,10,"SEC",0,NA,"W",25,23,2,"Mississippi State","SEC",4,4,0,0,NA,0,0,3,5,4,5,1
+"Virginia",2026,10,"ACC",0,NA,"BYE",NA,NA,NA,"BYE","BYE",NA,NA,0,0,NA,0,0,4,5,4,5,-3
+"Washington",2026,10,"Big Ten",0,NA,"L",25,28,-3,"Penn State","Big Ten",4,4,0,0,NA,0,0,5,3,5,4,-1
+"Washington State",2026,10,"Pac-12",0,NA,"BYE",NA,NA,NA,"BYE","BYE",NA,NA,0,0,NA,0,0,1,8,1,8,-6
+"West Virginia",2026,10,"Big 12",0,NA,"L",48,53,-5,"Texas Tech","Big 12",7,1,931,0,NA,0,0,5,3,5,4,-1
+"Western Kentucky",2026,10,"Conference USA",0,NA,"L",42,51,-9,"Middle Tennessee","Conference USA",4,4,0,0,NA,0,0,3,5,3,6,-2
+"Western Michigan",2026,10,"Mid-American",0,NA,"BYE",NA,NA,NA,"BYE","BYE",NA,NA,0,0,NA,0,0,6,3,6,3,1
+"Wisconsin",2026,10,"Big Ten",0,NA,"W",31,10,21,"Rutgers","Big Ten",2,6,0,0,NA,0,0,5,3,6,3,1
+"Wyoming",2026,10,"Mountain West",0,NA,"W",41,35,6,"UNLV","Mountain West",5,3,0,0,NA,0,0,5,3,6,3,4
